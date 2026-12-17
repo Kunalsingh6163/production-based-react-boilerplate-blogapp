@@ -1,0 +1,29 @@
+
+src/
+│
+├── assets/
+│
+├── components/
+│   └── common/
+│       ├── Loader.jsx
+│       └── ErrorMessage.jsx
+│
+├── features/
+│   └── posts/
+│       ├── components/
+│       │   ├── Post.jsx
+│       │   └── PostList.jsx
+│       │
+│       ├── services/
+│       │   └── postService.js
+│       │
+│       └── hooks/
+│           └── usePosts.js
+│
+├── lib/
+│   └── axios.js
+│
+├── App.jsx
+├── main.jsx
+│
+└── index.css
