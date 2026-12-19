@@ -16,6 +16,8 @@ const usePost = () => {
         setPost(data);
       } catch (error) {
         console.error(`Something error`, error);
+        // IMPORTANT: Update error state when API request fails
+        setError("Failed to fetch posts. Please try again.");
       } finally {
         setLoading(false);
       }
