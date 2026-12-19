@@ -1,0 +1,20 @@
+This application developed into Phase wise, so can be learn actual concepts.
+
+Phase-1
+- in this phase create the boilerplate according to the industry based.(Done)
+- file and folder structure for reusable components. (Done)
+- firstly create ui to display Posts with cards. 
+- use the api to integrate into the component to display data. (Done)
+
+Phase-2
+- restructure api call, use a custom axios to call the api with method.
+- use service file & folder to integrate the api.
+- Posts should open with their id, mean that dynamic routing.
+- css maintan and show a good looking UI.
+- Post data should display with pagination.
+- sort data according to the Id assending and decending.
+
+Phase-3
+- reusable component and use into the ui components.
+- Error handling properly.
+- Custom Hooks.
