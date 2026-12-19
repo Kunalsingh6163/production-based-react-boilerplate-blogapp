@@ -3,7 +3,7 @@ This application developed into Phase wise, so can be learn actual concepts.
 Phase-1
 - in this phase create the boilerplate according to the industry based.(Done)
 - file and folder structure for reusable components. (Done)
-- firstly create ui to display Posts with cards. 
+- firstly create ui to display Posts with cards. (Done)
 - use the api to integrate into the component to display data. (Done)
 
 Phase-2

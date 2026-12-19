@@ -1,0 +1,23 @@
+.loading {
+  text-align: center;
+  text-decoration: solid;
+  color: blue;
+  font-size: large;
+}
+
+.title {
+  color: blueviolet;
+  text-emphasis: none;
+  text-align: center;
+  font-size: 200%;
+}
+
+.postCard {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+
+  /* Light gray bottom shadow */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
