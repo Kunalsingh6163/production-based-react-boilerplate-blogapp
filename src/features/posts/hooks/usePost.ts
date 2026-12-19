@@ -1,0 +1,28 @@
+import { useEffect, useState } from "react";
+import type { Post } from "../types/Post";
+import { getPosts } from "../services/PostService";
+
+const usePost = () => {
+  const [post, setPost] = useState<Post[]>([]);
+  const [error, setError] = useState<string | null>(null);
+  const [loading, setLoading] = useState<boolean>(true);
+
+  useEffect(() => {
+    const fetchPost = async () => {
+      try {
+        setLoading(true);
+        setError(null);
+        const data = await getPosts();
+        setPost(data);
+      } catch (error) {
+        console.error(`Something error`, error);
+      } finally {
+        setLoading(false);
+      }
+    };
+    fetchPost();
+  }, []);
+  return { post, error, loading };
+};
+
+export default usePost;

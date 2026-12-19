@@ -1,55 +1,6 @@
-import { useEffect, useState } from "react";
-
-interface Post {
-  userId: number;
-  id: number;
-  title: string;
-  body: string;
-}
-
+import usePost from "../hooks/usePost";
 function PostList() {
-  const [post, setPost] = useState<Post[]>([]);
-  const [error, setError] = useState<string | null>(null);
-  const [loading, setLoading] = useState<boolean>(true);
-
-  useEffect(() => {
-    const Postdata = async () => {
-      const controller = new AbortController();
-      try {
-        setError(null);
-        setLoading(true);
-        const response = await fetch(
-          `https://jsonplaceholder.typicode.com/posts`,
-          {
-            signal: controller.signal,
-          },
-        );
-        // handle if response not ok
-        if (!response.ok) {
-          throw new Error(`Response Error: ${response.status}`);
-        }
-        const data = await response.json();
-        setPost(data);
-      } catch (error) {
-        // Ignore request cancellation errors
-        if (error instanceof Error && error.name === "AbortError") {
-          return;
-        }
-        setError(
-          Error instanceof Error ? error.message : "Something went wrong.",
-        );
-      } finally {
-        if (!controller.signal.aborted) {
-          setLoading(false);
-        }
-      }
-      // Cleanup: cancel API request on unmount
-      return () => {
-        controller.abort();
-      };
-    };
-    Postdata();
-  }, []);
+  const { post, error, loading } = usePost();
   return (
     <>
       {loading ? (
