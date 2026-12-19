@@ -7,7 +7,7 @@ function PostList() {
   return (
     <>
       {loading ? (
-        <p className={styles.loading}>Loading...</p>
+        <p className={styles.loading}>Loading posts...</p>
       ) : error ? (
         <p role="alert">{error}</p>
       ) : post.length === 0 ? (

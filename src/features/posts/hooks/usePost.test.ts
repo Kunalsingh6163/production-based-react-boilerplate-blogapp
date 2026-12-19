@@ -2,7 +2,7 @@ import { describe, it, expect, vi } from "vitest";
 import { renderHook, waitFor } from "@testing-library/react";
 import usePost from "./usePost";
 import { getPosts } from "../services/PostService";
-import type { Post } from "../types/Post";
+import type { Post } from "../types/Post.type";
 
 // Mock the service function
 vi.mock("../services/PostService", () => ({

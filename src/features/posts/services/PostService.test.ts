@@ -1,7 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import api from "../../../lib/axios";
 import { getPosts } from "./PostService";
-import type { Post } from "../types/Post";
+import type { Post } from "../types/Post.type";
 
 // Mock the Axios instance
 vi.mock("../../../lib/axios", () => ({

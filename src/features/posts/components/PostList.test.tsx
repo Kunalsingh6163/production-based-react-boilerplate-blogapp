@@ -1,10 +1,8 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { render, screen } from "@testing-library/react";
-
 import PostList from "./PostList";
 import usePost from "../hooks/usePost";
-
-import type { Post } from "../types/Post";
+import type { Post } from "../types/Post.type";
 
 vi.mock("../hooks/usePost", () => ({
   default: vi.fn(),
