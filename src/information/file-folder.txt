@@ -2,7 +2,7 @@
 src/
 │
 ├── assets/
-│
+│   └── hero.png
 ├── components/
 │   └── common/
 │       ├── Loader.jsx
@@ -12,18 +12,23 @@ src/
 │   └── posts/
 │       ├── components/
 │       │   ├── Postlist.module.css
-│       │   └── PostList.jsx
-│       │
+│       │   └── PostList.tsx
+│       │   └── PostList.test.tsx
 │       ├── services/
-│       │   └── postService.js
-│       │
+│       │   └── postService.ts
+│       │   └── postService.test.ts
 │       └── hooks/
-│           └── usePosts.js
-│
+│           └── usePosts.ts
+│           └── usePosts.test.ts
 ├── lib/
-│   └── axios.js
+│   └── axios.ts
+├── routes/
+│   └── AppRoutes.tsx
 │
+├── test/
+│   └── setup.ts
 ├── App.jsx
+├── App.css
 ├── main.jsx
 │
 └── index.css

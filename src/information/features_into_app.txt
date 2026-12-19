@@ -7,14 +7,16 @@ Phase-1
 - use the api to integrate into the component to display data. (Done)
 
 Phase-2
-- restructure api call, use a custom axios to call the api with method.
-- use service file & folder to integrate the api.
+- restructure api call, use a custom axios to call the api with method. (Done)
+- use service file & folder to integrate the api. (Done)
 - Posts should open with their id, mean that dynamic routing.
-- css maintan and show a good looking UI.
+- css maintain and show a good looking UI. (Done)
 - Post data should display with pagination.
 - sort data according to the Id assending and decending.
 
 Phase-3
 - reusable component and use into the ui components.
 - Error handling properly.
-- Custom Hooks.
+- Custom Hooks. (Done)
+- Write Docs in README.md (Done)
+- Deploy the project on Vercel. (Done)

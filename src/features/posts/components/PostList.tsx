@@ -1,5 +1,6 @@
 import usePost from "../hooks/usePost";
 import styles from "./Postlist.module.css";
+import { Link } from "react-router-dom";
 
 function PostList() {
   const { post, error, loading } = usePost();
@@ -21,6 +22,7 @@ function PostList() {
                 <div key={item.id} className={styles.postCard}>
                   <p>Title: {item.title}</p>
                   <p>Body: {item.body}</p>
+                  <Link to={`/posts/${item.id}`}>Read More</Link>
                 </div>
               );
             })}
