@@ -11,7 +11,7 @@ src/
 ├── features/
 │   └── posts/
 │       ├── components/
-│       │   ├── Post.jsx
+│       │   ├── Postlist.module.css
 │       │   └── PostList.jsx
 │       │
 │       ├── services/
